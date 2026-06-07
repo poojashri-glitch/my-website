@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Secret💜</title>
+<style>
+body {
+    margin: 0;
+    font-family:'Poppins';
+    text-align: center;
+    background: black;
+    color: white;
+}
+/* BIG TITLE */
+h1 {
+    font-size: 50px;
+    color: violet;
+}
+
+/* MEDIUM TITLE */
+h2 {
+    font-size: 35px;
+}
+
+/* PARAGRAPH TEXT */
+p {
+    font-size: 25px;
+}
+
+.section {
+    display: none;
+    padding: 20px;
+}
+#login {
+    display: block;
+    margin-top: 100px;
+}
+img {
+    width: 100%;
+    max-width: 900px;
+    margin: 15px;
+    border-radius: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    background: purple;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+</style>
+</head>
+<body>
+<!-- 🔐 LOGIN -->
+<div id="login" class="section">
+    <h1>Enter Password🔒</h1>
+    <input type="password" id="pass">
+    <br><br>
+    <button onclick="login()">Enter</button>
+    <p id="error"></p>
+</div>
+<!-- 🏠 HOME -->
+<div id="home" class="section">
+    <h1>Welcome 💜</h1>
+    <img src="img21.jpg">
+    <p>HAPPIEST 20TH BIRTHDAY PAHH💜🦋</p>
+    <button onclick="showPage('page2')">Start</button>
+</div>
+<!-- 📄 ALL PAGES MERGED -->
+<div id="page2" class="section">
+    <h2>Page 2</h2>
+    <img src="img1.jpg">
+<p>
+Today is all about you💜
+Let's take a beautiful journey together.
+</p>
+    <button onclick="showPage('page3')">Next</button>
+</div>
+<div id="page3" class="section">
+    <h2>Page 3</h2>
+    <img src="img2.jpg">
+   <p>
+    Every moment spent with you becomes a beautiful memory that akways remains you💜
+</p>
+    <button onclick="showPage('page4')">Next</button>
+</div>
+<div id="page4" class="section">
+    <h2>Page 4</h2>
+    <img src="img3.jpg">
+    <p>Thank you for all the happinessand the support that you give to me in my life💜🦋</p>
+    <button onclick="showPage('page5')">Next</button>
+</div>
+<div id="page5" class="section">
+    <h2>Page 5</h2>
+    <img src="img4.jpg">
+    <p>No matter what happens,
+I will always support you and be with you💜</p>
+    <button onclick="showPage('page6')">Next</button>
+</div>
+<div id="page6" class="section">
+    <h2>Page 6</h2>
+    <img src="img5.jpg">
+    <p>A small surprise is waiting for you...</p>
+    <button onclick="showPage('page7')">Next</button>
+</div>
+<div id="page7" class="section">
+    <h2>Page 7</h2>
+    <img src="img26.jpg">
+    <p>Dear Rishi,
+Thank you for all the smiles,
+all the support,
+and all the beautiful Memories
+Love you always the same Pahh💜</p>
+    <button onclick="showPage('page8')">Next</button>
+</div>
+<div id="page8" class="section">
+    <h2>Page 8</h2>
+    <img src="img7.jpg">
+    <p>You are my greatest gift i had and meet inmy lifetime❤️</p>
+    <button onclick="showPage('page9')">Next</button>
+</div>
+<div id="page9" class="section">
+    <h2>Page 9</h2>
+    <img src="img20.jpg">
+    <p>Today is your special day. YAHH!! IT'S Your 20TH Birthday💜
+Let's celebrate together💜</p>
+    <button onclick="showPage('page10')">Next</button>
+</div>
+<div id="page10" class="section">
+    <h2>Page 10</h2>
+    <img src="img9.jpg">
+    <p>The best hours in my life journey💜
+The best one ever i had in my life💜
+Today is my special ones Birthday💜</p>
+    <button onclick="showPage('page11')">Next</button>
+</div>
+<div id="page11" class="section">
+    <h2>Page 11</h2>
+    <img src="img17.jpg">
+    <p>My heart smiles whenever I think of you and being with you💜🦋</p>
+    <button onclick="showPage('page12')">Next</button>
+</div>
+<div id="page12" class="section">
+    <h2>Page 12</h2>
+    <img src="img11.jpg">
+    <p>Every picture tells a beautiful story of us💜.</p>    
+    <button onclick="showPage('page13')">Next</button>
+</div>
+<div id="page13" class="section">
+    <h2>Page 13</h2>
+    <img src="img12.jpg">
+    <p>Thank you for every laugh,every memory,
+and every moment we share together💜</p>
+    <button onclick="showPage('page14')">Next</button>
+</div>
+<div id="page14" class="section">
+    <h2>Page 14</h2>
+    <img src="img13.jpg">
+    <p>
+Your smile can brighten even the darkest day of my life💜🦋</p>
+    <button onclick="showPage('page15')">Next</button>
+</div>
+<div id="page15" class="section">
+    <h2>Page 15</h2>
+    <img src="img14.jpg">
+    <p>You make ordinary days to a special days and to feel magical💜</p>
+    <button onclick="showPage('page16')">Next</button>
+</div>
+<div id="page16" class="section">
+    <h2>Page 16</h2>
+    <img src="img23.jpg">
+    <p>You are my favorite thought💜</p>
+    <button onclick="showPage('page17')">Next</button>
+</div>
+<div id="page17" class="section">
+    <h2>Page 17</h2>
+    <img src="img22.jpg">
+    <p>Every day is better with you💜🦋</p>
+    <button onclick="showPage('page18')">Next</button>
+</div>
+<div id="page18" class="section">
+    <h2>Page 18</h2>
+    <img src="img17.jpg">
+    <p>If I Know what lolve is,it is because of you💜</p>
+    <button onclick="showPage('page19')">Next</button>
+</div>
+<div id="page19" class="section">
+    <h2>Page 19</h2>
+    <img src="img18.jpg">
+    <p>My Soul and your soul are forever tangled💜</p>
+    <button onclick="showPage('page20')">Next</button>
+</div>
+<div id="page20" class="section">
+    <h2>Page 20</h2>
+    <img src="img19.jpg">
+    <p>Every picture is a beautiful memory I treasure💜</p>
+    <button onclick="showPage('page21')">Next</button>
+</div>
+<div id="page21" class="section">
+    <h2>💜 Final Page 💜</h2>
+    <img src="img8.jpg">
+    <p>Thank you for being part of my life💜🦋
+May your smile never fade,
+your dreams come true💫,
+and your heart always stay happy💜
+You are truly special to me💜
+You are my everything💜
+You are my special one💜💫
+I Love You Forever Pahh💜
+Epovumm sarri Epovumm sarri ennakuu neegha tha unghaluku naa tha💜</p>
+    <br><br>
+    <button onclick="showPage('home')">Back to Home</button>
+</div>
+<!-- 🎵 MUSIC -->
+<audio id="music" loop>
+    <source src="music4.mp3">
+    <script>
+// 🔐 LOGIN
+function login() {
+    let p = document.getElementById("pass").value;
+    if (p === "LOVEUGUNDU") {
+        showPage("home");
+        document.getElementById("music").play();
+    } else {
+        document.getElementById("error").innerText = "Wrong Password!";
+    }
+}
+// 🔄 PAGE SWITCH
+function showPage(id) {
+    let s = document.querySelectorAll(".section");
+    s.forEach(sec => sec.style.display = "none");
+
+    document.getElementById(id).style.display = "block";
+}
+</script>
+</body>
+</html>
